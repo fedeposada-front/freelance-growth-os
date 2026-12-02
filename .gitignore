@@ -1,0 +1,9 @@
+# Private handoffs and credentials must stay outside public Git history
+/FREELANCE_GROWTH_OS_MASTER*.md
+/private/
+/.local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
